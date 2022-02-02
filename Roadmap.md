@@ -1,0 +1,13 @@
+- LMF support
+- Migrate to Mysql.
+- Integrate with a lemmatizer.
+- Improve Entry Form 
+-- Default value
+-- Inserting child
+-- Empty Child (saved only if pristine)
+- default
+- Improve API
+- Better Gateway
+- Auto adding of word forms (using word generator).
+- Workflow for adding/reviewing new entries. 
+- Different levels of user permissions.
